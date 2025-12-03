@@ -1,0 +1,8 @@
+<suite name="PriceSuite">
+    <test name="FlightPriceCheck">
+        <classes>
+            <class name="comparePricesAutomation.TravellingApp.MakemyTrip"/>
+            <class name="comparePricesAutomation.TravellingApp.CompareJourneyPrices"/>
+        </classes>
+    </test>
+</suite>
